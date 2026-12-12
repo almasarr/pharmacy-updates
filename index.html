@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RxLine — برنامج إدارة الصيدليات | المسار للأنظمة والبرامج</title>
+<meta name="claude:search" content="Arabic landing page for a pharmacy management desktop program: features, real screenshots, illustrated install and activation steps, FAQ and WhatsApp/Facebook contact buttons. Product website with a download call to action.">
+<meta name="description" content="RxLine برنامج عربي لإدارة الصيدليات في العراق: بيع بالباركود، مخزون وصلاحيات، ديون الزبائن، جرد وتقارير، يشتغل بدون إنترنت. من المسار للأنظمة والبرامج.">
+<meta property="og:title" content="RxLine — برنامج إدارة الصيدليات">
+<meta property="og:description" content="بيع، مخزون، ديون، جرد وتقارير — بدون إنترنت. نسخة تجريبية مجانية.">
+<meta property="og:image" content="shot-home.jpg">
+<link rel="icon" href="favicon.png">
+<style>
+  /* ===== إعدادات سهلة التعديل: الرقم ورابط الفيسبوك تحت بالسكربت ===== */
+  @font-face { font-family: Tajawal; src: url(tajawal-arabic-500.woff2) format('woff2'); font-weight: 500; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; font-display: swap; }
+  @font-face { font-family: Tajawal; src: url(tajawal-arabic-700.woff2) format('woff2'); font-weight: 700; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; font-display: swap; }
+  @font-face { font-family: Tajawal; src: url(tajawal-arabic-800.woff2) format('woff2'); font-weight: 800; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; font-display: swap; }
+  @font-face { font-family: Tajawal; src: url(tajawal-latin-500.woff2) format('woff2'); font-weight: 500; unicode-range: U+0000-00FF; font-display: swap; }
+  @font-face { font-family: Tajawal; src: url(tajawal-latin-700.woff2) format('woff2'); font-weight: 700; unicode-range: U+0000-00FF; font-display: swap; }
+  @font-face { font-family: Tajawal; src: url(tajawal-latin-800.woff2) format('woff2'); font-weight: 800; unicode-range: U+0000-00FF; font-display: swap; }
+
+  :root { --teal:#2f8a80; --teal-d:#1d655d; --teal-l:#e6f3f0; --navy:#0f2a3d; --ink:#1c2b2e; --mute:#5c6d70; --bg:#f4f8f7; --card:#fff; --line:#dde8e5; --wa:#1fa855; --fb:#1877f2; --red:#e5484d; }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Tajawal, "Segoe UI", Tahoma, Arial, sans-serif; font-weight: 500; color: var(--ink); background: var(--bg); line-height: 1.8; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--teal-d); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+  /* الشريط العلوي الثابت */
+  .topbar { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .topbar .wrap { display: flex; align-items: center; gap: 14px; height: 70px; }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .logo img { width: 44px; height: 44px; border-radius: 12px; }
+  .logo b { font-size: 22px; font-weight: 800; color: var(--teal-d); line-height: 1.1; display: block; }
+  .logo small { font-size: 13px; color: var(--mute); display: block; }
+  .topbar nav { display: flex; gap: 20px; margin-inline-start: auto; }
+  .topbar nav a { text-decoration: none; color: var(--mute); font-weight: 700; font-size: 15px; }
+  .topbar nav a:hover { color: var(--teal-d); }
+  .topbar .btn { padding: 10px 18px; font-size: 15px; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 26px; border-radius: 14px; font-size: 17px; font-weight: 800; text-decoration: none; border: 0; cursor: pointer; font-family: inherit; transition: transform .12s, box-shadow .12s, background .12s; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .btn.dl { background: var(--teal); color: #fff; box-shadow: 0 6px 18px rgba(47,138,128,.28); }
+  .btn.dl:hover { background: var(--teal-d); }
+  .btn.wa { background: var(--wa); color: #fff; }
+  .btn.fb { background: var(--fb); color: #fff; }
+  .btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+
+  /* البداية */
+  .hero { padding: 56px 0 30px; background: radial-gradient(1000px 420px at 85% -10%, #dff1ec 0%, transparent 60%), var(--bg); }
+  .hero h1 { font-size: clamp(30px, 5vw, 52px); font-weight: 800; line-height: 1.3; color: var(--navy); }
+  .hero h1 em { font-style: normal; color: var(--teal); }
+  .hero .lead { font-size: clamp(17px, 2.2vw, 20px); color: var(--mute); max-width: 720px; margin-top: 14px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .ver { color: var(--mute); font-size: 14px; margin-top: 10px; }
+  .checks { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 22px; padding: 0; list-style: none; font-size: 17px; font-weight: 700; color: #3a4a4d; }
+  .checks li::before { content: "✓"; color: var(--wa); font-weight: 800; margin-inline-end: 8px; }
+  .mobile-note { display: none; margin-top: 18px; background: #fff8e6; border: 1px solid #f1dc9f; border-radius: 14px; padding: 12px 16px; font-size: 15px; }
+  .mobile-note b { color: #8a5b00; }
+
+  /* إطار الشاشة */
+  .frame { background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 20px 50px rgba(15,42,61,.12); overflow: hidden; }
+  .frame .dots { display: flex; gap: 7px; padding: 12px 16px; border-bottom: 1px solid var(--line); background: #fafcfb; }
+  .frame .dots i { width: 11px; height: 11px; border-radius: 50%; background: #d8e2e0; display: block; }
+  .hero .frame { margin-top: 40px; }
+
+  section { padding: 64px 0 10px; }
+  .kicker { color: var(--teal); font-weight: 800; font-size: 15px; letter-spacing: .3px; }
+  h2 { font-size: clamp(26px, 3.8vw, 38px); font-weight: 800; color: var(--navy); line-height: 1.35; margin: 4px 0 8px; }
+  .sub { color: var(--mute); font-size: 18px; max-width: 760px; }
+
+  /* المميزات */
+  .feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 28px; }
+  .feat { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+  .feat .ic { width: 50px; height: 50px; border-radius: 14px; background: var(--teal-l); color: var(--teal-d); display: grid; place-items: center; margin-bottom: 12px; }
+  .feat .ic svg { width: 26px; height: 26px; }
+  .feat h3 { font-size: 19px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+  .feat p { color: var(--mute); font-size: 15.5px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 800; background: var(--teal); color: #fff; border-radius: 8px; padding: 1px 8px; vertical-align: 3px; margin-inline-start: 6px; }
+  .tag.paid { background: #8a5b00; }
+
+  /* من داخل البرنامج */
+  .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; margin-top: 28px; }
+  .shot figure { margin: 0; }
+  .shot .frame { cursor: zoom-in; transition: transform .15s; }
+  .shot .frame:hover { transform: translateY(-3px); }
+  .shot h3 { font-size: 19px; font-weight: 800; color: var(--navy); margin-top: 14px; }
+  .shot p { color: var(--mute); font-size: 15.5px; }
+
+  /* الخطوات */
+  .steps { display: grid; gap: 18px; margin-top: 30px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: center; }
+  .step .num { width: 46px; height: 46px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 800; font-size: 20px; display: grid; place-items: center; margin-bottom: 10px; }
+  .step h3 { font-size: 22px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+  .step p { color: var(--mute); font-size: 16.5px; }
+  .step .vis { background: #f3f7f6; border-radius: 16px; padding: 18px; display: grid; place-items: center; min-height: 200px; }
+  .code { font-family: Consolas, "Courier New", monospace; background: #eef3f2; border: 1px solid var(--line); border-radius: 6px; padding: 0 7px; font-size: 14.5px; direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+  /* رسومات توضيحية بسيطة */
+  .dlchip { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; display: flex; align-items: center; gap: 12px; box-shadow: 0 8px 22px rgba(15,42,61,.08); direction: ltr; width: min(100%, 360px); }
+  .dlchip .f { width: 40px; height: 40px; border-radius: 10px; background: var(--teal); display: grid; place-items: center; color: #fff; font-weight: 800; }
+  .dlchip b { font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; display: block; }
+  .dlchip small { color: var(--mute); font-family: "Segoe UI", Arial, sans-serif; }
+  .smart { direction: ltr; background: #0b5aa6; color: #fff; border-radius: 6px; padding: 18px 20px; width: min(100%, 380px); font-family: "Segoe UI", Arial, sans-serif; box-shadow: 0 10px 26px rgba(11,90,166,.3); }
+  .smart .t { font-size: 20px; font-weight: 600; margin-bottom: 6px; }
+  .smart .d { font-size: 12.5px; opacity: .9; line-height: 1.5; }
+  .smart .more { display: inline-block; margin-top: 10px; font-size: 13px; text-decoration: underline; outline: 2px dashed #ffd84d; outline-offset: 3px; border-radius: 3px; padding: 0 3px; }
+  .smart .row { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+  .smart .row span { border: 1px solid rgba(255,255,255,.7); padding: 5px 14px; font-size: 13px; }
+  .smart .row .run { background: #fff; color: #0b5aa6; font-weight: 700; outline: 2px dashed #ffd84d; outline-offset: 3px; }
+  .chat { background: #e9e2d8; border-radius: 16px; padding: 16px; width: min(100%, 360px); display: grid; gap: 8px; }
+  .chat .m { max-width: 85%; border-radius: 12px; padding: 8px 12px; font-size: 14.5px; box-shadow: 0 1px 1px rgba(0,0,0,.08); }
+  .chat .me { background: #d9fdd3; justify-self: start; }
+  .chat .them { background: #fff; justify-self: end; }
+  .chat .m .code { background: rgba(255,255,255,.6); font-size: 13px; }
+  .step .vis img { border-radius: 12px; box-shadow: 0 10px 26px rgba(15,42,61,.12); max-height: 360px; width: auto; }
+
+  /* الأسئلة */
+  .faq { margin-top: 26px; display: grid; gap: 10px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+  summary { cursor: pointer; font-weight: 800; font-size: 17px; color: var(--navy); list-style: none; display: flex; justify-content: space-between; gap: 10px; }
+  summary::after { content: "+"; color: var(--teal); font-size: 22px; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { color: var(--mute); margin-top: 8px; font-size: 16px; }
+
+  /* التواصل */
+  .contact { margin-top: 70px; background: linear-gradient(150deg, var(--navy) 0%, #14435a 100%); color: #fff; border-radius: 26px; padding: 40px 30px; text-align: center; }
+  .contact h2 { color: #fff; }
+  .contact p { opacity: .85; font-size: 18px; }
+  .contact .cta { justify-content: center; }
+  .contact .phone { font-size: 26px; font-weight: 800; margin-top: 18px; letter-spacing: 1px; }
+  .contact .phone a { color: #fff; text-decoration: none; }
+
+  footer { padding: 34px 0 90px; color: var(--mute); font-size: 14px; }
+  footer .wrap { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: space-between; }
+  footer .by { display: flex; align-items: center; gap: 10px; }
+  footer .by img { width: 42px; height: 42px; border-radius: 50%; }
+  footer .by b { color: var(--ink); }
+
+  /* زر الواتساب العائم */
+  .float-wa { position: fixed; bottom: 20px; left: 20px; z-index: 40; width: 60px; height: 60px; border-radius: 50%; background: var(--wa); display: grid; place-items: center; box-shadow: 0 8px 22px rgba(31,168,85,.4); }
+  .float-wa svg { width: 32px; height: 32px; fill: #fff; }
+
+  /* تكبير الصور */
+  .lb { position: fixed; inset: 0; background: rgba(10,25,35,.86); z-index: 60; display: none; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out; }
+  .lb.on { display: flex; }
+  .lb img { max-height: 92vh; border-radius: 12px; }
+
+  @media (max-width: 860px) {
+    .topbar nav { display: none; }
+    .topbar .wrap { justify-content: space-between; }
+    .shots { grid-template-columns: 1fr; }
+    .step { grid-template-columns: 1fr; }
+    .hero { padding-top: 34px; }
+    .mobile-note { display: block; }
+    .btn { width: 100%; }
+    .topbar .btn { width: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#"><img src="icon.png" alt=""><span><b>RxLine</b><small>من المسار للأنظمة والبرامج</small></span></a>
+    <nav><a href="#features">المميزات</a><a href="#screens">من داخل البرنامج</a><a href="#install">التثبيت والتفعيل</a><a href="#faq">أسئلة</a><a href="#contact">تواصل معنا</a></nav>
+    <a class="btn dl dl-link" href="#install">تنزيل البرنامج</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>برنامج إدارة الصيدليات<br><em>بسيط، عربي، ويشتغل بدون إنترنت</em></h1>
+    <p class="lead">بيع بالباركود، مخزون وصلاحيات، ديون الزبائن، جرد وتقارير وأرباح — كل شي على حاسبة الصيدلية، وبياناتك تبقى عندك.</p>
+    <div class="cta">
+      <a class="btn dl dl-link" href="#install"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>تنزيل النسخة التجريبية</a>
+      <a class="btn wa wa-link" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.4Z"/></svg>راسلنا على واتساب</a>
+      <a class="btn fb fb-link" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.7.2-1.2 1.2-1.2H17V2.2C16.7 2.1 15.6 2 14.4 2 11.8 2 10 3.6 10 6.4V8H7v3.5h3V22h4V11.5h2.9l.5-3.5H14Z"/></svg>راسلنا على فيسبوك</a>
+    </div>
+    <p class="ver" id="ver">لحاسبات Windows 10 و 11 — نسخة تجريبية مجانية</p>
+    <div class="mobile-note"><b>فاتح من الموبايل؟</b> البرنامج يشتغل على حاسبة ويندوز. اضغط <a href="#" id="share-pc">أرسل الرابط لحاسبتك</a> وافتحه من الحاسبة، أو راسلنا ونساعدك.</div>
+    <ul class="checks"><li>يعمل بلا إنترنت</li><li>رخصة دائمة</li><li>عدة حاسبات مترابطة</li><li>تحديثات من داخل البرنامج</li><li>عربي بالكامل</li></ul>
+    <div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-home.jpg" alt="الشاشة الرئيسية لبرنامج RxLine" width="1360" height="820"></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section id="features">
+  <div class="kicker">المميزات</div>
+  <h2>كل اللي تحتاجه الصيدلية يومياً</h2>
+  <p class="sub">صُمم لصيدليات العراق: دينار ودولار، بيع بالعلبة أو بالشريط، وديون الزبائن.</p>
+  <div class="feats">
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M3 4h2l2.4 11h11L21 8H6.2"/></svg></div><h3>بيع سريع بالباركود</h3><p>امسح الباركود أو اكتب أول حروف الدواء. بيع بالعلبة أو بالشريط، وطباعة وصل.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 20.5 3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7Z"/><path d="m8.5 8.5 7 7"/></svg></div><h3>المخزون والصلاحيات</h3><p>كل دواء بوجباته وتواريخ انتهائها. البيع يطلع من الأقرب انتهاءً أولاً.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div><h3>تنبيهات ذكية</h3><p>الأدوية المنتهية، والقريبة من الانتهاء، واللي نفدت أو قاربت تنفد — بالألوان.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>ديون الزبائن</h3><p>بيع آجل، تسديد بدفعات، وكشف حساب للزبون يبين كل علاج أخذه.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div><h3>الجرد</h3><p>جرد المخزون والمبيعات والديون والأرباح، تصدير Excel و PDF بضغطة.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v3M11 11v7M15 7v11M19 12v6"/></svg></div><h3>التقارير والأرباح</h3><p>مبيعات وأرباح اليوم والشهر، المصروفات، خسائر التالف، والصندوق والوردية.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17h4V5H2v12h3M20 17h2v-3.3a1 1 0 0 0-.3-.7L18 9h-4v8h1"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></div><h3>الموردون والمذاخر</h3><p>فواتير المذاخر وديونها وتسديدها، بالدينار والدولار.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></div><h3>مرتجع بضغطة</h3><p>ابحث عن أي فاتورة باسم الدواء أو رقم الفاتورة، وسجّل المرتجع بضغطة ويرجع الدواء للمخزون.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>المستخدمين والصلاحيات</h3><p>حساب لكل موظف بصلاحياته، وسجل تدقيق يبين منو سوى شنو.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg></div><h3>نسخ احتياطي</h3><p>نسخ تلقائي يومي، ونسخة على الفلاشة حتى لو تعطلت الحاسبة.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="8" height="6" rx="1"/><rect x="14" y="3" width="8" height="6" rx="1"/><path d="M6 9v4h12V9M12 13v4"/><rect x="8" y="17" width="8" height="4" rx="1"/></svg></div><h3>أكثر من حاسبة <span class="tag paid">إضافة</span></h3><p>حاسبات إضافية بالصيدلية تشتغل على نفس البيانات عبر شبكة الصيدلية.</p></div>
+    <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div><h3>تحديثات بضغطة</h3><p>التحديث ينزل من داخل البرنامج، وبياناتك تبقى مثل ما هي.</p></div>
+  </div>
+</section>
+
+<section id="screens">
+  <div class="kicker">من داخل البرنامج</div>
+  <h2>شاشات حقيقية من RxLine</h2>
+  <p class="sub">لقطات من البرنامج نفسه ببيانات تجريبية. اضغط على أي صورة حتى تكبرها.</p>
+  <div class="shots">
+    <div class="shot"><figure><div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-pos.jpg" alt="نقطة البيع" loading="lazy"></div></figure><h3>نقطة البيع</h3><p>امسح أو اكتب، والبرنامج يبين الكمية اللي تبقى بعد البيع. بيع نقدي أو آجل على زبون.</p></div>
+    <div class="shot"><figure><div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-drugs.jpg" alt="الأدوية والمخزون" loading="lazy"></div></figure><h3>الأدوية والمخزون</h3><p>قيمة المخزون بسعر الشراء والبيع، والربح المتوقع. الألوان تبين الناقص والمنتهي.</p></div>
+    <div class="shot"><figure><div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-add.jpg" alt="إضافة دواء" loading="lazy"></div></figure><h3>إضافة دواء بخطوة وحدة</h3><p>الاسم والسعر والكمية والصلاحية بنافذة وحدة. أدوية، مكملات، تجميل، مستلزمات طبية.</p></div>
+    <div class="shot"><figure><div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-reports.jpg" alt="التقارير" loading="lazy"></div></figure><h3>التقارير والأرباح</h3><p>المبيعات، سعر شراء المباع، صافي الأرباح والمصروفات، لأي مدة تختارها.</p></div>
+    <div class="shot"><figure><div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-customers.jpg" alt="الزبائن والديون" loading="lazy"></div></figure><h3>الزبائن والديون</h3><p>مجموع الديون ودين كل زبون. بيع آجل وتسديد بدفعات وكشف حساب.</p></div>
+    <div class="shot"><figure><div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-inventory.jpg" alt="الجرد" loading="lazy"></div></figure><h3>الجرد</h3><p>كل وجبة بتاريخها وسعرها وقيمتها. تصدير Excel و PDF، وتختار الأعمدة بنفسك.</p></div>
+    <div class="shot"><figure><div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-alerts.jpg" alt="التنبيهات" loading="lazy"></div></figure><h3>التنبيهات</h3><p>المنتهي، والقريب من الانتهاء، والنافد، واللي قارب ينفد — بصفحة وحدة.</p></div>
+    <div class="shot"><figure><div class="frame"><div class="dots"><i></i><i></i><i></i></div><img src="shot-sales.jpg" alt="المرتجع من فاتورة" loading="lazy"></div></figure><h3>فواتير البيع والمرتجع</h3><p>ابحث عن أي فاتورة باسم الدواء أو رقم الفاتورة، وحدد الأدوية اللي رجعها الزبون، وسجّل المرتجع بضغطة ويرجع الدواء للمخزون.</p></div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="kicker">التثبيت والتفعيل</div>
+  <h2>من التنزيل لأول فاتورة بدقائق</h2>
+  <p class="sub">النسخة التجريبية والنسخة الدائمية تتفعل بنفس الطريقة: ترسل لنا رمز جهازك، ونرسلك كود التفعيل.</p>
+  <div class="steps">
+
+    <div class="step">
+      <div><div class="num">1</div><h3>نزّل ملف التثبيت</h3><p>اضغط زر التنزيل من حاسبة الصيدلية (ويندوز 10 أو 11). ينزل ملف اسمه مثل <span class="code" id="fname">RxLine-Setup.exe</span>.</p>
+        <div class="cta"><a class="btn dl dl-link" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>تنزيل البرنامج</a></div></div>
+      <div class="vis"><div class="dlchip"><div class="f">⬇</div><div><b id="fname2">RxLine-Setup.exe</b><small>Download complete — Open file</small></div></div></div>
+    </div>
+
+    <div class="step">
+      <div><div class="num">2</div><h3>ثبّته على حاسبة الصيدلية</h3><p>افتح الملف. إذا طلعت نافذة ويندوز الزرقاء <span class="code">Windows protected your PC</span> اضغط <b>«More info»</b> بعدها <b>«Run anyway»</b>. هذا التحذير طبيعي لأي برنامج جديد ويطلع مرة وحدة بس.</p></div>
+      <div class="vis"><div class="smart"><div class="t">Windows protected your PC</div><div class="d">Microsoft Defender SmartScreen prevented an unrecognized app from starting.</div><span class="more">More info</span><div class="row"><span class="run">Run anyway</span><span>Don't run</span></div></div></div>
+    </div>
+
+    <div class="step">
+      <div><div class="num">3</div><h3>انسخ رمز الجهاز</h3><p>بعد التثبيت يفتح البرنامج على شاشة التفعيل. بيها <b>رمز الجهاز</b> — رمز خاص بحاسبتك. اضغط <b>«إرسال الرمز بالواتساب»</b> أو <b>«نسخ الرمز»</b>.</p></div>
+      <div class="vis"><img src="shot-act-card.jpg" alt="شاشة التفعيل"></div>
+    </div>
+
+    <div class="step">
+      <div><div class="num">4</div><h3>أرسل الرمز واستلم الكود</h3><p>أرسل الرمز لنا على الواتساب أو الفيسبوك، واكتب اسم الصيدلية. نرسلك <b>كود التفعيل</b> للنسخة التجريبية.</p>
+        <div class="cta"><a class="btn wa wa-link" href="#">أرسل الرمز على واتساب</a><a class="btn fb fb-link" href="#" target="_blank" rel="noopener">أو على فيسبوك</a></div></div>
+      <div class="vis"><div class="chat"><div class="m me">مرحبا، أريد نسخة تجريبية لصيدلية الشفاء<br>رمز الجهاز: <span class="code">AB12-CD34-EF56-GH78</span></div><div class="m them">أهلاً بيك 🌿 هذا كود التفعيل، الصقه بالبرنامج:<br><span class="code">PH1.eyJ…</span></div></div></div>
+    </div>
+
+    <div class="step">
+      <div><div class="num">5</div><h3>الصق الكود وابدأ</h3><p>الصق الكود بمربع «كود التفعيل» واضغط <b>«تفعيل»</b>. يفتح البرنامج ببيانات شرح جاهزة حتى تشوف كل شي شلون يشتغل.</p><p style="margin-top:8px">لما تشتري <b>النسخة الدائمية</b> نرسلك كود جديد، وبيانات الشرح تنمسح تلقائياً وتبدأ ببياناتك.</p></div>
+      <div class="vis"><img src="shot-home.jpg" alt="البرنامج بعد التفعيل" loading="lazy"></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="faq">
+  <div class="kicker">أسئلة</div>
+  <h2>أسئلة تتكرر</h2>
+  <div class="faq">
+    <details><summary>هل يحتاج إنترنت؟</summary><p>لا. البرنامج يشتغل بالكامل بدون إنترنت. الإنترنت بس للتحديثات إذا تريدها.</p></details>
+    <details><summary>وين تنحفظ بياناتي؟</summary><p>على حاسبة الصيدلية نفسها، مو على الإنترنت. والبرنامج يسوي نسخة احتياطية تلقائية، وتكدر تنسخها على فلاشة.</p></details>
+    <details><summary>إذا تعطلت الحاسبة؟</summary><p>ترجع بياناتك من النسخة الاحتياطية اللي على الفلاشة. تنصب البرنامج على حاسبة ثانية وترجع النسخة، وتراسلنا حتى نفعّل الرخصة عليها.</p></details>
+    <details><summary>أكدر أشغله على أكثر من حاسبة؟</summary><p>نعم، كإضافة مدفوعة. الحاسبات الإضافية تتصل بالحاسبة الرئيسية على شبكة الصيدلية وتشتغل على نفس البيانات.</p></details>
+    <details><summary>شنو المطلوب من أجهزة؟</summary><p>حاسبة Windows 10 أو 11 (64-bit). طابعة وصولات حرارية أو أي طابعة A4، وقارئ باركود USB — كلها اختيارية.</p></details>
+    <details><summary>شلون أشتري النسخة الدائمية؟</summary><p>راسلنا على الواتساب أو الفيسبوك. الرخصة دائمة، والتحديثات تنزل من داخل البرنامج.</p></details>
+  </div>
+</section>
+
+<div class="contact" id="contact">
+  <h2>جرّبه بصيدليتك مجاناً</h2>
+  <p>نزّل النسخة التجريبية، وراسلنا لأي سؤال أو لطلب عرض سعر.</p>
+  <div class="cta">
+    <a class="btn dl dl-link" href="#" style="background:#fff;color:var(--teal-d)">تنزيل البرنامج</a>
+    <a class="btn wa wa-link" href="#">راسلنا على واتساب</a>
+    <a class="btn fb fb-link" href="#" target="_blank" rel="noopener">صفحتنا على فيسبوك</a>
+  </div>
+  <div class="phone"><a class="tel-link ltr" href="#"></a></div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="by"><img src="almasar.png" alt="المسار"><div><b>المسار للأنظمة والبرامج</b><br>استوديو تصميم الأنظمة والحلول البرمجية</div></div>
+    <div>© <span id="yr"></span> RxLine — <a class="tel-link ltr" href="#"></a></div>
+  </div>
+</footer>
+
+<a class="float-wa wa-link" href="#" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.4Z"/></svg></a>
+
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+// ===== عدّل هنا =====
+var PHONE = '07834400918';                 // رقم الواتساب والاتصال
+var FB_PAGE = '';                          // رابط صفحة الفيسبوك، مثلاً: https://www.facebook.com/almasar.iq
+var FB_NAME = 'المسار للأنظمة والبرامج';    // اسم الصفحة (يُستعمل للبحث إذا الرابط فارغ)
+var REPO = 'almasarr/pharmacy-updates';   // مكان ملفات التثبيت على GitHub
+// =====================
+
+var intl = '964' + PHONE.replace(/^0/, '');
+var waMsg = encodeURIComponent('مرحبا، أريد أستفسر عن برنامج RxLine للصيدليات');
+var fb = FB_PAGE || ('https://www.facebook.com/search/top?q=' + encodeURIComponent(FB_NAME));
+document.querySelectorAll('.wa-link').forEach(function (a) { a.href = 'https://wa.me/' + intl + '?text=' + waMsg; a.target = '_blank'; a.rel = 'noopener'; });
+document.querySelectorAll('.fb-link').forEach(function (a) { a.href = fb; });
+document.querySelectorAll('.tel-link').forEach(function (a) { a.href = 'tel:+' + intl; a.textContent = PHONE; });
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// زر التنزيل: يجيب آخر إصدار منشور وينزّل الملف مباشرة.
+var dlUrl = 'https://github.com/' + REPO + '/releases/latest';
+function setDl(u) { document.querySelectorAll('.dl-link').forEach(function (a) { if (!a.closest('.topbar') && !a.closest('.hero')) a.href = u; }); }
+setDl(dlUrl);
+fetch('https://api.github.com/repos/' + REPO + '/releases/latest')
+  .then(function (r) { return r.ok ? r.json() : null; })
+  .then(function (rel) {
+    if (!rel || !rel.assets) return;
+    var a = rel.assets.filter(function (x) { return /^(?:RxLine|Pharmark)-Setup-.*\.exe$/.test(x.name); })[0];
+    if (!a) return;
+    setDl(a.browser_download_url);
+    document.getElementById('fname').textContent = a.name;
+    document.getElementById('fname2').textContent = a.name;
+    document.getElementById('ver').textContent = 'الإصدار ' + rel.tag_name.replace(/^v/, '') + ' · ' + Math.round(a.size / 1048576) + ' MB · لحاسبات Windows 10 و 11 — نسخة تجريبية مجانية';
+  })
+  .catch(function () {});
+
+// من الموبايل: إرسال رابط الموقع للحاسبة (مشاركة أو نسخ).
+document.getElementById('share-pc').addEventListener('click', function (e) {
+  e.preventDefault();
+  var url = location.href.split('#')[0];
+  if (navigator.share) navigator.share({ title: 'RxLine', text: 'برنامج إدارة الصيدليات — افتحه من الحاسبة', url: url }).catch(function () {});
+  else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { alert('انسخ الرابط وافتحه من الحاسبة:\n' + url); });
+});
+
+// تكبير الصور
+var lb = document.getElementById('lb');
+document.querySelectorAll('.shot .frame img, .step .vis img').forEach(function (img) {
+  img.style.cursor = 'zoom-in';
+  img.addEventListener('click', function () { lb.querySelector('img').src = img.src; lb.classList.add('on'); });
+});
+lb.addEventListener('click', function () { lb.classList.remove('on'); });
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('on'); });
+</script>
+</body>
+</html>
